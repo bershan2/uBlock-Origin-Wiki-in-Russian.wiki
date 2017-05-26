@@ -1,1 +1,1 @@
-Welcome to the uBlock-Origin-Wiki-in-Russian wiki!
+Welcome to the uBlock-Origin-Wiki-in-Russian wiki! <./123>

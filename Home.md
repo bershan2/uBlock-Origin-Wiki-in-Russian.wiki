@@ -2,7 +2,7 @@
 ## TODO in the translation
 * change all screenshots (to be in Russian)
 * fix links after moving project to Wiki/site (remove `.md`) -- OK for now.
-* in _О необходимых разрешениях в Chromium_ (_About the required permissions_) check the translations of permissions
+* in _О необходимых разрешениях в Chromium_ (_About the required permissions_) check the translations of permissions; "Access your tabs and browsing activity" is missing from the list now...
 
 ## TODO in the original and then bring here:
 * in _Краткое руководство по всплывающему пользовательскому интерфейсу_ (_Quick guide: popup user interface_) change the heading levels `####` on Tools section.
